@@ -1,9 +1,13 @@
 // ship.js — one job: the ship in flight. Thrust you can see, drift you can
 // feel, a leg that costs fuel and time.
+import { worldById } from './worlds.js';
+
 export function newShip(atId) {
+  const home = worldById(atId);
   return {
     from: atId, to: null, progress: 0, legCost: 0,
-    x: 0, y: 0, angle: 0, thrusting: false, driftX: 0, driftY: 0,
+    x: home ? 40 + home.x : 0, y: home ? 70 + home.y : 0,
+    angle: 0, thrusting: false, driftX: 0, driftY: 0,
     thrust: 62,
   };
 }
