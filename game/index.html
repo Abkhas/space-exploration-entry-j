@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<!-- ARKLIGHT — The Last Ark of the Ashen Star.
+  Pitch: you are the keeper of the MSV CINDER, the last ark, carrying 240
+  colonists in cryo through the Ashen Reach. The reactor is the clock: every
+  jump ticks it down. Fuel buys distance, hull buys risk, crew buys work,
+  salvage buys everything back — and three GENESIS CORES (PYRA, SQUALL,
+  HOLLOW) are the price of HAVEN, the new homeworld.
+  Features: seeded procgen sector (8 worlds + station, all named) · an
+  economy where fuel, hull, crew, salvage and reactor trade against each
+  other · a visible one-budget dilemma on the chart (PYRA 14 + HOLLOW 16 +
+  HAVEN 22 = 52 > FUEL 47) · scans that answer and change the next move
+  (the BRAID shortcut lane) · rover surface runs with a beacon to reach ·
+  a trade station whose reactor-charge price rises every time you buy ·
+  a win condition: 3 cores + HAVEN before the reactor goes dark.
+  Controls: click a world to select, click again to fly · SPACE scan ·
+  L land the rover · G work the world you stand on (scoop, drill, salvage,
+  rescue, enter HAVEN) · Arrow keys / A D drive the rover · B buy fuel ·
+  R repair hull · C charge reactor · S sell salvage · M back to chart.
+  Original names, art and code throughout; no network calls, no libraries. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ARKLIGHT — The Last Ark of the Ashen Star</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #04060f; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; }
+  canvas { width: min(1280px, 100vw, 177.78vh); height: auto; max-height: 100vh; display: block; background: #04060f; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720"></canvas>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
